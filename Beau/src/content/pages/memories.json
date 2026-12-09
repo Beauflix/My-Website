@@ -1,0 +1,29 @@
+{
+  "hero": {
+    "label": "Guestbook",
+    "title": "Memories",
+    "subtitle": "Leave a story, a moment, or just a few words. Every memory matters."
+  },
+  "formHeading": "Share Your Memory",
+  "formSubtext": "Did Beau make you laugh until it hurt? Did he show up when you needed him most? Tell us about it.",
+  "placeholderMessages": [
+    {
+      "id": "m1",
+      "name": "Sarah M.",
+      "message": "Beau taught me that the best moments in life are the ones you don't plan. I'll never forget that summer road trip.",
+      "date": "June 2024"
+    },
+    {
+      "id": "m2",
+      "name": "The Johnson Family",
+      "message": "You've always been the heart of every gathering. Your laugh is the soundtrack of our best memories.",
+      "date": "March 2024"
+    },
+    {
+      "id": "m3",
+      "name": "Old friend",
+      "message": "Twenty years of friendship and you still manage to surprise me. Here's to many more.",
+      "date": "January 2024"
+    }
+  ]
+}

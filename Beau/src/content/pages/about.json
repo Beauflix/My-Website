@@ -1,0 +1,23 @@
+{
+  "hero": {
+    "label": "",
+    "title": "About Beau",
+    "quote": "b"
+  },
+  "intro": "B",
+  "sections": [
+    {
+      "id": "s1",
+      "heading": "The Early Days",
+      "body": "B",
+      "image": "/airo-assets/images/pages/home/moments-portrait-1"
+    },
+    {
+      "id": "s2",
+      "heading": "The Spirit That Defines Him",
+      "body": "b",
+      "image": "/airo-assets/images/pages/home/moments-portrait-2"
+    }
+  ],
+  "closing": "b"
+}

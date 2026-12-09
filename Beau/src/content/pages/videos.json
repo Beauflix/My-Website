@@ -1,0 +1,33 @@
+{
+  "hero": {
+    "label": "Film",
+    "title": "Videos",
+    "subtitle": "Beau in motion — captured on film."
+  },
+  "clips": [
+    {
+      "id": "v1",
+      "title": "Add a title",
+      "description": "Drop your video clip here — replace this placeholder.",
+      "src": "",
+      "thumbnail": "/airo-assets/images/pages/home/video-still",
+      "order": 1
+    },
+    {
+      "id": "v2",
+      "title": "Add a title",
+      "description": "Drop your video clip here — replace this placeholder.",
+      "src": "",
+      "thumbnail": "/airo-assets/images/pages/home/hero",
+      "order": 2
+    },
+    {
+      "id": "v3",
+      "title": "Add a title",
+      "description": "Drop your video clip here — replace this placeholder.",
+      "src": "",
+      "thumbnail": "/airo-assets/images/pages/home/moments-large",
+      "order": 3
+    }
+  ]
+}

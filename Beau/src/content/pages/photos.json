@@ -1,0 +1,51 @@
+{
+  "hero": {
+    "label": "Gallery",
+    "title": "Photos",
+    "subtitle": "A life in pictures — milestones, adventures, and everyday moments."
+  },
+  "collections": [
+    {
+      "id": "col-1",
+      "title": "Early Years",
+      "photos": [
+        {
+          "id": "p1",
+          "src": "/airo-assets/images/pages/home/moments-large",
+          "caption": "Add your caption here",
+          "order": 1
+        },
+        {
+          "id": "p2",
+          "src": "/airo-assets/images/pages/home/moments-portrait-1",
+          "caption": "Add your caption here",
+          "order": 2
+        },
+        {
+          "id": "p3",
+          "src": "/airo-assets/images/pages/home/moments-portrait-2",
+          "caption": "Add your caption here",
+          "order": 3
+        }
+      ]
+    },
+    {
+      "id": "col-2",
+      "title": "Adventures",
+      "photos": [
+        {
+          "id": "p4",
+          "src": "/airo-assets/images/pages/home/cta-photo",
+          "caption": "Add your caption here",
+          "order": 1
+        },
+        {
+          "id": "p5",
+          "src": "/airo-assets/images/pages/home/video-still",
+          "caption": "Add your caption here",
+          "order": 2
+        }
+      ]
+    }
+  ]
+}

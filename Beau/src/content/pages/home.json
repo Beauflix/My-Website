@@ -1,0 +1,26 @@
+{
+  "hero": {
+    "name": "Beau",
+    "tagline": "",
+    "subtext": "Bold. Spirited. Unforgettable."
+  },
+  "about": {
+    "pullQuote": "Bold. Spirited. Unforgettable.",
+    "intro": "Beau is someone who has never let life pass him by. A man of deep warmth, sharp wit, and an unshakeable spirit — he has faced every chapter with the same fire that defines him. This is his story, told through the moments that matter most."
+  },
+  "moments": {
+    "sectionLabel": "Moments",
+    "sectionSubtitle": "A life in pictures"
+  },
+  "video": {
+    "sectionLabel": "Watch Beau",
+    "description": "Captured on film — the laugh, the energy, the man himself.",
+    "ctaText": "View All Videos"
+  },
+  "connect": {
+    "heading": "Share a Memory",
+    "body": "Did Beau make you laugh until it hurt? Did he show up when you needed him most? We want to hear it. Leave a memory, a story, or just a few words — every one of them matters.",
+    "ctaText": "Leave a Memory",
+    "ctaHref": "/memories"
+  }
+}
